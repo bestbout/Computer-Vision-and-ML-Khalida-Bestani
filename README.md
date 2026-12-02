@@ -24,6 +24,7 @@ I am an Applied AI student at Houston City College, specializing in Machine lear
 ## Portfolio Structure
 
 ```text
+
 Khalida-Bestani-AI-Portfolio/
 │
 ├── README.md
