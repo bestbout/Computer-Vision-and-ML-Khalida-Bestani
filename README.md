@@ -18,7 +18,7 @@ I am an Applied AI student at Houston City College, specializing in Machine lear
 
 ## Computer Vision (ITAI 1378)
 
-     [View Project](Object Detection System) - Real-time detection using YOLO
+     [Object Detection System] - Real-time detection using YOLO
 
 
 ## Portfolio Structure
