@@ -55,19 +55,48 @@ I am interested in combining this background with AI to explore intelligent virt
 
 [Explore my XR projects on ArtStation](https://www.artstation.com/myartstation/projects)
 
-## Technical Skills & Tools
 
-- **Programming:** Python, SQL
-- **Data:** Pandas, NumPy
-- **Machine Learning:** Scikit-learn, Logistic Regression, Random Forest
-- **NLP:** NLTK, spaCy, TF-IDF, VADER
-- **Computer Vision:** OpenCV, YOLO (where used)
-- **Development:** Jupyter Notebook, Google Colab, VS Code
-- **Database:** Oracle APEX
-- **Version Control:** Git, GitHub
 
-## Future Goals
+## About Me
 
-I want to continue developing my practical experience in Artificial Intelligence, Machine Learning, and Computer Vision.
+I am an Applied AI student at Houston City College, specializing in Machine learning and computer vision. This portfolio showcases my journey through the AI program.
+## Technical Skills
 
-I am particularly interested in the intersection of AI and XR, including intelligent training simulations, adaptive virtual environments, and assistive technologies.
+    Python, TensorFlow, PyTorch, Keras
+    Machine Learning & Deep Learning
+    Computer Vision (OpenCV)
+    Natural Language Processing & Text Analysis
+    Jupyter Notebooks, Google Colab, Git/GitHub
+
+## Featured Courses & Projects
+## Machine Learning (ITAI 1371)
+
+    [View Project](https://github.com/bestbout/Applied-AI-Portfolio---Khalida-Bestani/tree/main/ComputerVision-ITAI1378)Sentiment Analysis Tool – Achieved 89.28% accuracy using Logistic Regression on the IMDB Movie Review Dataset
+
+## Computer Vision (ITAI 1378)
+
+     [View Project](Object Detection System) - Real-time detection using YOLO
+
+
+FirstName-LastName-AI-Portfolio/
+├── README.md                      # Main overview of your portfolio
+│
+├── MachineLearning-ITAI1371/      # Course folder
+│   ├── README.md                  # Course overview
+│   ├── Project1-Sentiment-Analysis-of-service/
+│   │   ├── README.md              # Project documentation
+│   │   ├── Movie_Review_Sentiment_Classifier.ipynb   # Your Jupyter notebook  
+│   │   └── results/               # Saved outputs, plots, metrics
+│   │       ├── accuracy_plot.png
+│   │       ├── confusion_matrix best model.png
+│   │       └── Distibution of sentiment.txt
+│
+├── ComputerVision-ITAI1378/
+│   ├── README.md
+│   └── HeistHalters_Theft_Prevention_Project/
+│       ├── README.md
+│       ├── Theft_Prevention_Project Colab.pdf
+│       ├── Demo Video
+│       └── results/
+│           ├── Training progression.png
+│           └── performance_metrics.png
