@@ -14,11 +14,11 @@ I am an Applied AI student at Houston City College, specializing in Machine lear
 
 ## Machine Learning (ITAI 1371)
 
-    [View Project](https://github.com/bestbout/Applied-AI-Portfolio---Khalida-Bestani/tree/main/ComputerVision-ITAI1378)Sentiment Analysis Tool – Achieved 89.28% accuracy using Logistic Regression on the IMDB Movie Review Dataset
+  Sentiment Analysis Tool – Achieved 89.28% accuracy using Logistic Regression on the IMDB Movie Review Dataset
 
 ## Computer Vision (ITAI 1378)
 
-     [Object Detection System] - Real-time detection using YOLO
+  Object Detection System - Real-time detection using YOLO
 
 
 ## Portfolio Structure
