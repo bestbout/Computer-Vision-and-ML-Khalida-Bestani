@@ -39,7 +39,7 @@ Applied AI coursework and computer vision projects.
 ### 4. AI Applications Portfolio
 Exploring AI applications across different industries.
 
-(https://github.com/bestbout/AI-Applications-Portfolio-Khalida-Bestani)
+[View Project](https://github.com/bestbout/AI-Applications-Portfolio-Khalida-Bestani)
 
 ### 5. AI Data Science
 A retrieval-based customer-support assistant developed as a group project.
