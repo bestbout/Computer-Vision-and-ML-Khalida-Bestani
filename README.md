@@ -21,25 +21,34 @@ I am an Applied AI student at Houston City College, specializing in Machine lear
      [View Project](Object Detection System) - Real-time detection using YOLO
 
 
-FirstName-LastName-AI-Portfolio/
-├── README.md                      # Main overview of your portfolio
+## Portfolio Structure
+
+```text
+Khalida-Bestani-AI-Portfolio/
 │
-├── MachineLearning-ITAI1371/      # Course folder
-│   ├── README.md                  # Course overview
-│   ├── Project1-Sentiment-Analysis-of-service/
-│   │   ├── README.md              # Project documentation
-│   │   ├── Movie_Review_Sentiment_Classifier.ipynb   # Your Jupyter notebook  
-│   │   └── results/               # Saved outputs, plots, metrics
-│   │       ├── accuracy_plot.png
-│   │       ├── confusion_matrix best model.png
-│   │       └── Distibution of sentiment.txt
+├── README.md
 │
-├── ComputerVision-ITAI1378/
+├── MachineLearning-ITAI1371/
 │   ├── README.md
-│   └── HeistHalters_Theft_Prevention_Project/
+│   │
+│   └── Project1-Sentiment-Analysis/
 │       ├── README.md
-│       ├── Theft_Prevention_Project Colab.pdf
-│       ├── Demo Video
+│       ├── Movie_Review_Sentiment_Classifier.ipynb
+│       │
 │       └── results/
-│           ├── Training progression.png
-│           └── performance_metrics.png
+│           ├── accuracy_plot.png
+│           ├── confusion_matrix_best_model.png
+│           └── sentiment_distribution.txt
+│
+└── ComputerVision-ITAI1378/
+    ├── README.md
+    │
+    └── HeistHalters-Theft-Prevention-Project/
+        ├── README.md
+        ├── Theft_Prevention_Project_Colab.pdf
+        ├── Demo_Video/
+        │
+        └── results/
+            ├── training_progression.png
+            └── performance_metrics.png
+```
