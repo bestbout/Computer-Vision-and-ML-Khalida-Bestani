@@ -44,7 +44,7 @@ Exploring AI applications across different industries.
 ### 5. AI Data Science
 A retrieval-based customer-support assistant developed as a group project.
 
-[Add project repository link]
+[View Project][(https://github.com/bestbout/Khalida-Bestani-AI-DataScience-ITAI2377)
 
 ## XR Design & Development
 
